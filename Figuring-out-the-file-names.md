@@ -69,8 +69,6 @@ def decode_hex_to_flags(hex_value):
 
 ### Resolution table
 
-Here is the markdown table for the resolution entries based on the provided data:
-
 | Index | Width | Height |
 |-------|-------|--------|
 | 0     | 704   | 480    |
