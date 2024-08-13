@@ -6,20 +6,22 @@ https://github.com/starkillerOG/reolink_aio/blob/main/reolink_aio/typings.py#L40
 # Current findings
 
 "Rec" means record
+
+## Stream type
+
 M/S/E/C is stream type (see further down)
-the next digit is "len_index", a weird internal name: 0 is the main lens (wide angle) and 1 is the telephoto lens
-the one after is "version" (version of the file attributes logic, ie the version of the firmware that wrote the file)
+
+## Len_index
+
+The next digit (RecM**1**3) is "len_index", a weird internal name: 0 is the main lens (wide angle) and 1 is the telephoto lens
+
+## Version 
+The one (RecM1**3**) after is "version" (version of the file attributes logic, ie the version of the firmware that wrote the file). 
 
 The next items are obvious: the record date, prefixed by DST if daylight saving time was applicable, then start and end times
 
 ## Attributes 
-The magic hex values contain the following in version 3:
-                                     resolution_index_,tv_system,framerate,audio_index_,ai_pd,ai_fd,ai_vd,ai_ad,ai_other,encoder_type_index_,
-                                     is_schedule_record,is_motion_record,is_rf_record,is_doorbell_press_record
-
-indices are indices in internal tables, 3180x2160 resolution is index 51 for example
-
-Here is the table of flags for version 3 of the firmware (files called Rec..**3**):
+The magic hex values contain the following as of version 3 (files called Rec..**3**):
 
 | Flag Name                  | Bit Position | Bit Size | Comments |
 |----------------------------|--------------|----------|----------|
@@ -32,11 +34,11 @@ Here is the table of flags for version 3 of the firmware (files called Rec..**3*
 | ai_vd                      | 8            | 1        |  Vehicle Detected        |
 | ai_ad                      | 7            | 1        |  Animal Detected       |
 | encoder_type_index         | 5            | 2        |  index in internal encoder table (XXX figure out, easy)        |
-| is_schedule_record         | 4            | 1        |  is this a scheduled record?        |
-| is_motion_record           | 3            | 1        |  is this a motion detection record?        |
-| is_rf_record               | 2            | 1        |  radio frequency = remote control? unsure        |
-| is_doorbell_press_record   | 1            | 1        |  self explanatory        |
-| ai_other                   | 0            | 1        |  unsure        |
+| is_schedule_record         | 4            | 1        |  is this a scheduled record? added in version 1       |
+| is_motion_record           | 3            | 1        |  is this a motion detection record? added in version 1       |
+| is_rf_record               | 2            | 1        |  radio frequency = remote control? unsure, added in version 1        |
+| is_doorbell_press_record   | 1            | 1        |  self explanatory, added in version 3       |
+| ai_other                   | 0            | 1        |  unsure, added in version 2       |
 
 ```
 # Function to decode hex values into individual flags
