@@ -9,7 +9,14 @@ https://github.com/starkillerOG/reolink_aio/blob/main/reolink_aio/typings.py#L40
 
 ## Stream type
 
-M/S/E/C is stream type (see further down)
+|Label|Stream type                     | comment |
+|-------|----------------------------------|---|
+| M     | Main | H.265 4k                       | 
+| S     | Sub | H.264 low res                    |
+| E     | Extern | ? not on TrackMix Wifi  |
+| C     | Crop |  ? not on TrackMix Wifi    |
+| ?     | Invalid |  error case in Print_file_attr    |
+
 
 ## Len_index
 
@@ -93,10 +100,11 @@ resolution_dict = {
     76: (2880, 1620), 77: (2880, 1616), 78: (7680, 2160), 79: (4096, 1152),
     80: (2160, 7680), 81: (2560, 720), 82: (1920, 2560), 83: (480, 640),
     84: (672, 896), 85: (5120, 1552), 86: (4096, 1248), 87: (1920, 576)
-}```
+}
+```
 
 
-# Method/introduction
+# Method and data sources
 Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-810-a/ is a great start.
 /mnt/app contains the different application files run on the camera:
 ```
@@ -115,21 +123,8 @@ Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-81
 ./onvif &
 ```
 
-"recorder" loads libStorageFileManager.so
-Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name` is the function of interest.
-
-# `CSfmMp4RecFile::Print_file_attr`
-
-Looking at it, there are 4 stream types:
-
-|Label|Description from code                     | comment |
-|-------|----------------------------------|---|
-| M     | Main | H.265 4k                       | 
-| S     | Sub | H.264 low res                    |
-| E     | Extern | ? not on TrackMix Wifi  |
-| C     | Crop |  ? not on TrackMix Wifi    |
-| ?     | Invalid |  error case in Print_file_attr    |
-
+"recorder" loads **libStorageFileManager.so**
+Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name`, `CSfmMp4RecFile::Print_file_attr` and others are very interesting.
 
 2 encoder types (H264 and H265)
 
