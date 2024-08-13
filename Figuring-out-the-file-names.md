@@ -10,7 +10,8 @@ M/S/E/C is stream type (see further down)
 the next digit is "len_index", a weird internal name: 0 is actually the main lens (wide angle) and 1 is the telephoto lens
 the one after is "version" (version of the firmware? not 100% certain)
 
-The next item is obviously the record date, prefixed by DST if daylight saving time was applicable
+The next items are obvious: the record date, prefixed by DST if daylight saving time was applicable, then start and end times
+
 
 # Method/introduction
 Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-810-a/ is a great start.
