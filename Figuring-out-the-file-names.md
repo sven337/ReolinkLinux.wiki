@@ -3,9 +3,12 @@ File name pattern is Mp4Record/2024-08-12/RecM13_DST20240812_183729_183802_1F1EC
 What do the values stand for?
 https://github.com/starkillerOG/reolink_aio/blob/main/reolink_aio/typings.py#L402 has incomplete guesses. Let's improve on them.
 
-# Current findings
+# File name structure
 
-"Rec" means record
+| stream type | len_index | version | date | start time | end time | attributes | file size | 
+|-|-|-|-|-|-|-|-|
+| M | 1| 3 | DST20240812 | 183729 | 183802 | 1F1EC20 |7DD008 |
+
 
 ## Stream type
 
