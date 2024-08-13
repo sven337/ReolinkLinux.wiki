@@ -12,6 +12,7 @@ the one after is "version" (version of the file attributes logic, ie the version
 
 The next items are obvious: the record date, prefixed by DST if daylight saving time was applicable, then start and end times
 
+## Attributes 
 The magic hex values contain the following in version 3:
                                      resolution_index_,tv_system,framerate,audio_index_,ai_pd,ai_fd,ai_vd,ai_ad,ai_other,encoder_type_index_,
                                      is_schedule_record,is_motion_record,is_rf_record,is_doorbell_press_record
