@@ -22,4 +22,12 @@ Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-81
 ```
 
 "recorder" loads libStorageFileManager.so
-Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name` is the function of interest
+Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name` is the function of interest.
+See also  `CSfmMp4RecFile::Build_file_name`
+
+Looking at it, there are 4 stream types:
+M (main = 4k)
+S (sub = low res)
+E (??)
+C (??)
+
