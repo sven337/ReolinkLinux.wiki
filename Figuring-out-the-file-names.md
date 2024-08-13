@@ -33,6 +33,7 @@ Looking at it, there are 4 stream types:
 | S     | Sub | H.264 low res                    |
 | E     | Extern | ? not on TrackMix Wifi  |
 | C     | Crop |  ? not on TrackMix Wifi    |
+| ?     | Invalid |  error case in Print_file_attr    |
 
 
 
