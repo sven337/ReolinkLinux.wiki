@@ -12,6 +12,12 @@ the one after is "version" (version of the firmware? not 100% certain)
 
 The next items are obvious: the record date, prefixed by DST if daylight saving time was applicable, then start and end times
 
+The magic hex values contain the following in version 3:
+                                     resolution_index_,tv_system,framerate,audio_index_,ai_pd,ai_fd,ai_vd,ai_ad,flags,encoder_type_index_,
+                                     is_schedule_record,is_motion_record,is_rf_record,is_doorbell_press_record
+
+indices are indices in internal tables, 3180x2160 resolution is index 52 for example
+
 
 # Method/introduction
 Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-810-a/ is a great start.
