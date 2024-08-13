@@ -3,6 +3,16 @@ File name pattern is Mp4Record/2024-08-12/RecM13_DST20240812_183729_183802_1F1EC
 What do the values stand for?
 https://github.com/starkillerOG/reolink_aio/blob/main/reolink_aio/typings.py#L402 has incomplete and partially incorrect guesses. Let's improve on them.
 
+# Current findings
+
+"Rec" means record
+M/S/E/C is stream type (see further down)
+the next digit is "len_index", a weird internal name: 0 is actually the main lens (wide angle) and 1 is the telephoto lens
+the one after is "version" (version of the firmware? not 100% certain)
+
+The next item is obviously the record date, prefixed by DST if daylight saving time was applicable
+
+# Method/introduction
 Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-810-a/ is a great start.
 /mnt/app contains the different application files run on the camera:
 ```
