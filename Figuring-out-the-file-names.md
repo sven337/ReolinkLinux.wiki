@@ -23,18 +23,25 @@ Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-81
 
 "recorder" loads libStorageFileManager.so
 Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name` is the function of interest.
-See also  `CSfmMp4RecFile::Print_file_attr`
+
+# `CSfmMp4RecFile::Print_file_attr`
 
 Looking at it, there are 4 stream types:
 
 |Label|Description from code                     | comment |
 |-------|----------------------------------|---|
-| M     | Main | HEVC 4k                       | 
+| M     | Main | H.265 4k                       | 
 | S     | Sub | H.264 low res                    |
 | E     | Extern | ? not on TrackMix Wifi  |
 | C     | Crop |  ? not on TrackMix Wifi    |
 | ?     | Invalid |  error case in Print_file_attr    |
 
 
+2 encoder types (H264 and H265)
 
+Lots of things to RE the file attr struct
+
+# `CSfmMp4RecFile::Parse_file_name`
+
+TBD
 
