@@ -11,6 +11,9 @@
 [https://github.com/ReolinkCameraAPI/reolinkapipy](https://github.com/ReolinkCameraAPI/reolinkapipy) exposes Python bindings of the API
 I used that to implement a GUI https://github.com/ReolinkCameraAPI/reolinkapipy/pull/77
 
+![rvrg](https://github.com/user-attachments/assets/8fca87c6-7ed9-4b9a-88c0-403851b94471)
+
+
 This Python program is a graphical user interface designed for reviewing and managing video files from Reolink security cameras. It provides a convenient way to browse, play, and analyze recorded video footage.
 
 ## Features
