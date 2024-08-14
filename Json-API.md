@@ -10,6 +10,7 @@ Looks like the tool is built with libjson:
 ```
 
 Let us find what version of libjson, get it built and loaded up in Ghidra for best identification.
+Seems like they used buildroot.org to build a GCC 6 version, sadly that doesn't build on my modern system.
 
 Function `cgi_find_j2s` handles the Search API?
-Stream types are "main", "sub" and "autotrack" -- I did not know that one. XXX test it in action
+Stream types are "main", "sub" and "autotrack" -- I did not know that one, after testing it appears to be "sub" on channel1 only (so redundant with searching channel1).
