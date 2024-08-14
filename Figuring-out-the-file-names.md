@@ -1,7 +1,6 @@
 File name pattern is Mp4Record/2024-08-12/RecM13_DST20240812_183729_183802_1F1EC20_7DD008.mp4
 
 What do the values stand for?
-https://github.com/starkillerOG/reolink_aio/blob/main/reolink_aio/typings.py#L402 has incomplete guesses. Let's improve on them.
 
 # File name structure
 
@@ -131,9 +130,14 @@ Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name`, `CSfmMp
 
 2 encoder types (H264 and H265)
 
-Lots of things to RE the file attr struct
+# RE ideas
 
-# `CSfmMp4RecFile::Parse_file_name`
+- figure out the audio table (what for?)
+- figure out the full/real API
+- what does the "action" value for "Search" mean? reolinkapipy uses 1 but the PDF says 0
+- can we delete files remotely
+- confirm that Search cannot span more than one day
+- security holes? e.g. enable SSH remotely or serve files directly via HTTP...
 
-TBD
+
 
