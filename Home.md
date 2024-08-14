@@ -67,3 +67,11 @@ video_storage_dir=/tmp
 3. Use the GUI to browse, sort, and play video files
 4. Optionally, add more video files using the "Open Videos" button
 
+## Future work ideas
+
+- custom date searches instead of hardcoded 24h
+- make channel 1 visually subordinate to channel 0
+- expose missing flags in the UI (doorbell, rf trigger)
+- support loading file characteristics from a text file instead of having to have the real video on disk
+- support comments/annotation (such as a "interesting" checkbox saved in the text file)
+- ... 
