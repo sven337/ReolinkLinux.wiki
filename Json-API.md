@@ -192,45 +192,44 @@ There are 148 procs supported in the firmware.
 'rtmp=stop'
 ```
 
+## Undocumented API functions 
 Of these, here is the list of procs that are **not** documented in the PDF.
 
-```
-+'Analysis'
-+'DeleteImg'
-+'ExportImg'
-+'GetAiDenoise'
-+'GetAudioCfg'
-+'GetAuthorization'
-+'GetCloud'
-+'GetCloudSchedule'
-+'GetCloudScheduleV20'
-+'GetNorm'
-+'GetPerformance'
-+'GetPtzCurPos'
-+'GetPtzTraceSection'
-+'GetWebHook'
-+'HeartBeat'
-+'ImportCertificate'
-+'ImportImg'
-+'Preview'
-+'SetAiDenoise'
-+'SetAudioCfg'
-+'SetAuthorization'
-+'SetCloud'
-+'SetCloudSchedule'
-+'SetCloudScheduleV20'
-+'SetNorm'
-+'SetPtzTraceSection'
-+'SetWebHook'
-+'Shutdown'
-+'TestWebHook'
-+'onvifSnapPic'
-+'rtmp=auth'
-+'rtmp=start'
-+'rtmp=stop'
-```
-
-
+| Function Name | Comment |
+|---------------|---------|
+| Analysis | |
+| DeleteImg | |
+| ExportImg | |
+| GetAiDenoise | |
+| GetAudioCfg | |
+| GetAuthorization | |
+| GetCloud | |
+| GetCloudSchedule | |
+| GetCloudScheduleV20 | |
+| GetNorm | known by reolinkapipy |
+| GetPerformance | known by reolinkapipy |
+| GetPtzCurPos | |
+| GetPtzTraceSection | |
+| GetWebHook | |
+| HeartBeat | |
+| ImportCertificate | |
+| ImportImg | |
+| Preview | |
+| SetAiDenoise | |
+| SetAudioCfg | |
+| SetAuthorization | |
+| SetCloud | |
+| SetCloudSchedule | |
+| SetCloudScheduleV20 | |
+| SetNorm | |
+| SetPtzTraceSection | |
+| SetWebHook | |
+| Shutdown | |
+| TestWebHook | |
+| onvifSnapPic  |
+| rtmp=auth | |
+| rtmp=start | |
+| rtmp=stop | |
 
 ##  Search
 Function `cgi_find_j2s` handles the Search API?
