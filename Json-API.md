@@ -37,8 +37,10 @@ for i in range(num_addresses):
     address = base_address.add(i * offset)
 ```
 
-There are 148 procs.
-```'AddUser'
+There are 148 procs supported in the firmware.
+
+```
+'AddUser'
 'Analysis'
 'AudioAlarmPlay'
 'CertificateClear'
@@ -204,7 +206,6 @@ Of these, here is the list of procs that are **not** documented in the PDF.
 +'GetPerformance'
 +'GetPtzCurPos'
 +'GetPtzTraceSection'
-+'GetTime'
 +'GetWebHook'
 +'HeartBeat'
 +'ImportCertificate'
@@ -218,7 +219,6 @@ Of these, here is the list of procs that are **not** documented in the PDF.
 +'SetCloudScheduleV20'
 +'SetNorm'
 +'SetPtzTraceSection'
-+'SetTime'
 +'SetWebHook'
 +'Shutdown'
 +'TestWebHook'
