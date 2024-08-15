@@ -65,6 +65,7 @@ video_storage_dir=/tmp
 
 ## Future work ideas
 
+- prioritize download of video that is being clicked
 - custom date searches instead of hardcoded 24h
 - make channel 1 visually subordinate to channel 0
 - expose missing flags in the UI (doorbell, rf trigger)
