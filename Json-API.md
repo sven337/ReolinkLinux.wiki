@@ -15,6 +15,7 @@ Seems like they used buildroot.org to build a GCC 6 version, sadly that doesn't 
 
 0x1305EC contains the table of CGI procedures.
 id, name, then 3 function pointers, an unknown digit, and one more function pointer.
+
 ```
 struct cgi_proc_entry {
     int id;
@@ -25,9 +26,10 @@ struct cgi_proc_entry {
     dword field5_0x30;
     undefined *field6_0x34;
 };
-``
+```
 
 To get the complete list of CGI procs in Ghidra.
+
 ```
 base_address = toAddr(0x001305ec)
 offset = 0x38
