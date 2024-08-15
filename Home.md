@@ -7,4 +7,4 @@
 * Mobile app has a good video browser, but I don't want to use my phone
 
 # Reolink Video Review GUI
-See 
+See  https://github.com/sven337/ReolinkLinux/wiki/Reolink-Video-Review-GUI
