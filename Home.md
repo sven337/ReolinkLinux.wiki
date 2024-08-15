@@ -8,3 +8,10 @@
 
 # Reolink Video Review GUI
 See  https://github.com/sven337/ReolinkLinux/wiki/Reolink-Video-Review-GUI
+
+# Reolink PTZ Streamer
+See https://github.com/sven337/ReolinkLinux/wiki/Reolink-PTZ-Streamer
+
+# Reverse engineering notes
+
+See sidebar for my notes.
