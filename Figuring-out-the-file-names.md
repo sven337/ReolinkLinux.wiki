@@ -105,6 +105,9 @@ resolution_dict = {
 }
 ```
 
+## File size
+
+The last group of hex digits is simply the size of the file.
 
 # Method and data sources
 Blog post series at  https://serhack.me/articles/operating-system-reolink-rlc-810-a/ is a great start.
