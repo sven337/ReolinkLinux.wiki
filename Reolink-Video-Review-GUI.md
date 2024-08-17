@@ -66,8 +66,8 @@ video_storage_dir=/tmp
 ## Future work ideas
 
 - ~prioritize download of video that is being clicked~
+- ~make channel 1 visually subordinate to channel 0~
 - custom date searches instead of hardcoded 24h
-- make channel 1 visually subordinate to channel 0
 - expose missing flags in the UI (doorbell, rf trigger)
 - support loading file characteristics from a text file instead of having to have the real video on disk
 - support comments/annotation (such as a "interesting" checkbox saved in the text file)
