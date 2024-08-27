@@ -223,15 +223,9 @@ Value was 0 in the examples given to me.
 First character:
 **0**33C800000
 
-is 0 if the 0x1000000 flag was false (seems to be the case), or it can be the "animal type string" which is built from :
-```
-    uVar4._0_1_ = attr->is_schedule_record;
-    uVar4._1_1_ = attr->is_motion_record;
-    uVar4._2_1_ = attr->is_rf_record;
-    uVar4._3_1_ = attr->ai_other;
-```
-where the valid components of the string are:
-| if uVar4 AND  | then add this letter |
+0, or can be the "animal type string" build from the animal type integer described above.
+
+| animal type flag  | then add this letter |
 | - |-|
 | 0x1 | S |
 | 0x2 | B |
