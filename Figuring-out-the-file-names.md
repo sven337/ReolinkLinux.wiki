@@ -162,7 +162,7 @@ After end time is animal type.
 What follows is the resolution W and H.
 Then two hex values
 
-| stream type | len_index | version | date | start time | end time | animal type | width | height | hex1 | hex 2 |
+| stream type | len_index | version | date | start time | end time | animal type | width | height | attributes | filesize |
 |-|-|-|-|-|-|-|-|-|-|-|
 | C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E |
 
