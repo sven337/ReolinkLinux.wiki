@@ -164,14 +164,53 @@ RecS02_DST20240623_163915_163924_0_380_200_033C800000_7EB2A.mp4
 ```
 
 Let's look at libStorageFileManager.so from the home hub firmware
-There is a new unknown flag in the attributes: 0x1000000 which decides if the next character is a 0 or a type of record (schedule record, motion record, rf record, ai other).
+
+After end time is animal type.
 
 What follows is the resolution W and H.
 Then two hex values
 
-| stream type | len_index | version | date | start time | end time | record type | width | height | hex1 | hex 2 |
+| stream type | len_index | version | date | start time | end time | animal type | width | height | hex1 | hex 2 |
 |-|-|-|-|-|-|-|-|-|-|-|
 | C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E |
+
+## Valid attributes for Reolink home hub
+
+Files have a few more attributes than cameras, but the defines are the same.
+
+| Name | Hex Value |
+|------|-----------|
+| ATTR_UID | 1 |
+| ATTR_HAS_STREAM_TYPE | 2 |
+| ATTR_HAS_ENCODER_TYPE | 4 |
+| ATTR_HAS_LEN_INDEX | 8 |
+| ATTR_HAS_DATE | 10 |
+| ATTR_HAS_START_TIME | 20 |
+| ATTR_HAS_END_TIME | 40 |
+| ATTR_HAS_DST | 80 |
+| ATTR_HAS_DST \| ATTR_HAS_DATE | 90 |
+| ATTR_TV_SYSTEM | 100 |
+| ATTR_HAS_RESOLUTION | 200 |
+| ATTR_HAS_FRAMERATE | 400 |
+| ATTR_HAS_AUDIO | 800 |
+| ATTR_HAS_AI | 1000 |
+| ATTR_HAS_STORAGETYPE | 2000 |
+| ATTR_HAS_VERSION | 4000 |
+| ATTR_HAS_DIRECTORY | 8000 |
+| ATTR_HAS_NAME | 10000 |
+| ATTR_HAS_SIZE | 20000 |
+| ATTR_HAS_SCHEDULE_RECORD | 40000 |
+| ATTR_HAS_MOTIONDETECTION_RECORD | 80000 |
+| ATTR_HAS_RF_RECORD | 100000 |
+| ATTR_HAS_AI_OTHER | 200000 |
+| ATTR_HAS_DOORBELL_RECORD | 400000 |
+| ATTR_HAS_PICTURE_LAYOUT | 800000 |
+| ATTR_HAS_ANIMAL_TYPE | 1000000 |
+| ATTR_HAS_FILE_TYPE | 2000000 |
+| ATTR_HAS_PACKAGE_DELIVERED | 4000000 |
+| ATTR_HAS_PACKAGE_TAKENAWAY | 8000000 |
+| ATTR_HAS_PACKAGEEVENT | 10000000 |
+| ATTR_HAS_UPLOADFLAG | 20000000 |
 
 ## Version
 
