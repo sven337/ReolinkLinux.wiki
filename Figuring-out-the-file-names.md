@@ -220,7 +220,7 @@ Plus of course if the file attributes specify a version directly (?).
 Value was 0 in the examples given to me.
 
 ## Hex1
-First character:
+### First character
 **0**33C800000
 
 0, or can be the "animal type string" build from the animal type integer described above.
@@ -237,6 +237,65 @@ First character:
 | 0x80 | W |
 
 No idea what they stand for.
+
+### The rest is a hex attribute string. There are three possibilities: version 2, 6 and 7.
+
+```
+    flags_mapping_v7 = {          
+        'resolution_index': (31, 7),          
+        'tv_system': (30, 1),          
+        'framerate': (23, 7),          
+        'audio_index': (21, 2),          
+        'ai_pd': (20, 1),  # person detection          
+        'ai_fd': (19, 1),  # face detection          
+        'ai_vd': (18, 1),  # vehicle detection          
+        'ai_ad': (17, 1),  # animal detection          
+        'encoder_type_index': (15, 2),          
+        'is_schedule_record': (14, 1),          
+        'is_motion_record': (13, 1),          
+        'is_rf_record': (12, 1),          
+        'is_doorbell_record': (11, 1),          
+        'is_ai_other_record': (10, 1),          
+        'picture_layout_index': (3, 7),          
+        'package_delivered': (2, 1),          
+        'package_takenaway': (1, 1),          
+        'package_event': (0, 1)          
+    }          
+         
+
+    flags_mapping_v6 = {  
+        'resolution_index': (30, 7),  
+        'tv_system': (29, 1),  
+        'framerate': (22, 7),    
+        'audio_index': (20, 2),  
+        'ai_pd': (19, 1),  # person detection  
+        'ai_fd': (18, 1),  # face detection     
+        'ai_vd': (17, 1),  # vehicle detection  
+        'ai_ad': (16, 1),  # animal detection  
+        'encoder_type_index': (14, 2),  
+        'is_schedule_record': (13, 1),  
+        'is_motion_record': (12, 1),  
+        'is_rf_record': (11, 1),  
+        'is_doorbell_record': (10, 1),  
+        'is_ai_other_record': (9, 1),    
+        'picture_layout_index': (2, 7),  
+        'package_delivered': (1, 1),  
+        'package_takenaway': (0, 1),  
+    }  
+
+def decode_hex_to_flags_v6(hex_value):  
+    hex_value = int(hex_value, 16)  
+    flag_values = {}  
+  
+    for flag, (bit_position, bit_size) in flags_mapping.items():  
+        mask = ((1 << bit_size) - 1) << bit_position  
+        flag_values[flag] = (hex_value & mask) >> bit_position  
+  
+    return flag_values  
+```
+
+6 and 7 I have not seen and therefore could not test.
+
 
 # RE ideas
 
