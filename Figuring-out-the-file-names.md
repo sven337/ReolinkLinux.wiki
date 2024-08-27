@@ -287,7 +287,30 @@ The examples given to me were all version 2.
         'package_takenaway': (0, 1),  
     }  
 
-def decode_hex_to_flags_v6(hex_value):  
+flags_mapping_v2 = {
+        'resolution_index': (32,    7),
+        'tv_system': (31,           1),
+        'framerate': (24,           7),
+        'audio_index': (22,         2),
+        'ai_pd': (21,               1),  # person detection
+        'ai_fd': (20,               1),  # face detection
+        'ai_vd': (19,               1),  # vehicle detection
+        'ai_ad' : (18 ,             1),
+        'ai_other' : (16,           2), 
+        'encoder_type_index': (15,  1),
+        'is_schedule_record' : (14, 1),
+        'is_motion_record': (13,    1),
+        'is_rf_record': (12,        1),
+        'is_doorbell_record': (11,  1),
+        'picture_layout_index': (4, 7),
+        'package_delivered' : (3,   1),
+        'package_takenaway': (2,    1),
+        'package_event' : (1,       1),
+        'upload_flag' : (0,         1),
+}
+
+
+def decode_hex_to_flags(hex_value):  
     hex_value = int(hex_value, 16)  
     flag_values = {}  
   
@@ -298,6 +321,52 @@ def decode_hex_to_flags_v6(hex_value):
     return flag_values  
 ```
 
+```
+In [19]: decode_hex_to_flags('033C800000')
+Out[19]: 
+{'resolution_index': 3,
+ 'tv_system': 0,
+ 'framerate': 60,
+ 'audio_index': 2,
+ 'ai_pd': 0,
+ 'ai_fd': 0,
+ 'ai_vd': 0,
+ 'ai_ad': 0,
+ 'ai_other': 0,
+ 'encoder_type_index': 0,
+ 'is_schedule_record': 0,
+ 'is_motion_record': 0,
+ 'is_rf_record': 0,
+ 'is_doorbell_record': 0,
+ 'picture_layout_index': 0,
+ 'package_delivered': 0,
+ 'package_takenaway': 0,
+ 'package_event': 0,
+ 'upload_flag': 0}
+
+In [20]: decode_hex_to_flags('033C820000')
+Out[20]: 
+{'resolution_index': 3,
+ 'tv_system': 0,
+ 'framerate': 60,
+ 'audio_index': 2,
+ 'ai_pd': 0,
+ 'ai_fd': 0,
+ 'ai_vd': 0,
+ 'ai_ad': 0,
+ 'ai_other': 2,
+ 'encoder_type_index': 0,
+ 'is_schedule_record': 0,
+ 'is_motion_record': 0,
+ 'is_rf_record': 0,
+ 'is_doorbell_record': 0,
+ 'picture_layout_index': 0,
+ 'package_delivered': 0,
+ 'package_takenaway': 0,
+ 'package_event': 0,
+ 'upload_flag': 0}
+
+```
 
 
 # RE ideas
