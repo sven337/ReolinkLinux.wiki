@@ -2,7 +2,7 @@ File name pattern is Mp4Record/2024-08-12/RecM13_DST20240812_183729_183802_1F1EC
 
 What do the values stand for?
 
-# File name structure
+# File name structure for cameras
 
 | stream type | len_index | version | date | start time | end time | attributes | file size | 
 |-|-|-|-|-|-|-|-|
@@ -142,5 +142,25 @@ Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name`, `CSfmMp
 - confirm that Search cannot span more than one day
 - security holes? e.g. enable SSH remotely or serve files directly via HTTP...
 
+# Filename structure for Reolink Home Hub
 
+```
+`"/mnt/sda/<UID>-<NAME>/Mp4Record/2024-08-27/RecM02_DST20240827_090302_090334_0_800_800_033C820000_61B6F0.mp4"`
 
+First I thought the last 6 chars would be the tags so I made a list of those tags for diffrent events:
+```
+21DCCD - 001000011101110011001101 - pet + person
+182721 - 000110000010011100100001 - person
+18DF13 - 000110001101111100010011 - motion + person
+188FF9 - 000110001000111111111001 - pet
+17DD6E - 000101111101110101101110 - pet
+156701 - 000101010110011100000001 - motion
+1F25E5 - 000111110010010111100101 - motion
+RecC02_DST20240623_163915_163926_0_380_200_033C800000_8655E.mp4
+RecE02_DST20240623_163915_163925_0_780_438_033C820000_F6362.mp4
+RecM02_DST20240623_163915_163924_0_F00_870_033C820000_34B93A.mp4
+RecS02_DST20240623_163915_163924_0_380_200_033C800000_7EB2A.mp4
+
+```
+
+Let's look at libStorageFileManager.so from the home hub firmware
