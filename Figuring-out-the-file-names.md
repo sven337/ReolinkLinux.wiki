@@ -133,14 +133,6 @@ Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name`, `CSfmMp
 
 2 encoder types (H264 and H265)
 
-# RE ideas
-
-- figure out the audio table (what for?)
-- figure out the full/real API
-- what does the "action" value for "Search" mean? reolinkapipy uses 1 but the PDF says 0
-- can we delete files remotely
-- confirm that Search cannot span more than one day
-- security holes? e.g. enable SSH remotely or serve files directly via HTTP...
 
 # Filename structure for Reolink Home Hub
 
@@ -222,6 +214,11 @@ There are different possible versions.
 ```
 Plus of course if the file attributes specify a version directly (?).
 
+## Animal type
+
+4 byte integer. There is a build animal type string function, but I do not know what animal types are recognized.
+Value was 0 in the examples given to me.
+
 ## Hex1
 First character:
 **0**33C800000
@@ -247,7 +244,11 @@ where the valid components of the string are:
 
 No idea what they stand for.
 
+# RE ideas
 
-
-
-      
+- figure out the audio table (what for?)
+- figure out the full/real API
+- what does the "action" value for "Search" mean? reolinkapipy uses 1 but the PDF says 0
+- can we delete files remotely
+- confirm that Search cannot span more than one day
+- security holes? e.g. enable SSH remotely or serve files directly via HTTP...
