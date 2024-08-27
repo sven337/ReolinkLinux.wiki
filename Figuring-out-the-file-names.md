@@ -178,9 +178,9 @@ Then two hex values
 
 Files have a few more attributes than cameras, but the defines are the same.
 
-| Name | Hex Value |
-|------|-----------|
-| ATTR_UID | 1 |
+| Name | Hex Value | Specific to Hub (vs. camera) |
+|------|-----------|-----|
+| ATTR_UID | 1 | 
 | ATTR_HAS_STREAM_TYPE | 2 |
 | ATTR_HAS_ENCODER_TYPE | 4 |
 | ATTR_HAS_LEN_INDEX | 8 |
@@ -188,7 +188,6 @@ Files have a few more attributes than cameras, but the defines are the same.
 | ATTR_HAS_START_TIME | 20 |
 | ATTR_HAS_END_TIME | 40 |
 | ATTR_HAS_DST | 80 |
-| ATTR_HAS_DST \| ATTR_HAS_DATE | 90 |
 | ATTR_TV_SYSTEM | 100 |
 | ATTR_HAS_RESOLUTION | 200 |
 | ATTR_HAS_FRAMERATE | 400 |
@@ -204,13 +203,13 @@ Files have a few more attributes than cameras, but the defines are the same.
 | ATTR_HAS_RF_RECORD | 100000 |
 | ATTR_HAS_AI_OTHER | 200000 |
 | ATTR_HAS_DOORBELL_RECORD | 400000 |
-| ATTR_HAS_PICTURE_LAYOUT | 800000 |
-| ATTR_HAS_ANIMAL_TYPE | 1000000 |
-| ATTR_HAS_FILE_TYPE | 2000000 |
-| ATTR_HAS_PACKAGE_DELIVERED | 4000000 |
-| ATTR_HAS_PACKAGE_TAKENAWAY | 8000000 |
-| ATTR_HAS_PACKAGEEVENT | 10000000 |
-| ATTR_HAS_UPLOADFLAG | 20000000 |
+| ATTR_HAS_PICTURE_LAYOUT | 800000 |✓|
+| ATTR_HAS_ANIMAL_TYPE | 1000000 |✓|
+| ATTR_HAS_FILE_TYPE | 2000000 |✓|
+| ATTR_HAS_PACKAGE_DELIVERED | 4000000 |✓|
+| ATTR_HAS_PACKAGE_TAKENAWAY | 8000000 |✓|
+| ATTR_HAS_PACKAGEEVENT | 10000000 |✓|
+| ATTR_HAS_UPLOADFLAG | 20000000 |✓|
 
 ## Version
 
