@@ -238,7 +238,11 @@ Value was 0 in the examples given to me.
 
 No idea what they stand for.
 
-### The rest is a hex attribute string. There are three possibilities: version 2, 6 and 7.
+### The rest is a hex attribute string. 
+
+There are three possibilities: version 2, v6 and v7.
+v6 and v7 correspond to version tags (in the filename) of 0 and 1, respectively. I have not seen them and therefore could not test them.
+The examples given to me were all version 2.
 
 ```
     flags_mapping_v7 = {          
@@ -294,7 +298,6 @@ def decode_hex_to_flags_v6(hex_value):
     return flag_values  
 ```
 
-6 and 7 I have not seen and therefore could not test.
 
 
 # RE ideas
