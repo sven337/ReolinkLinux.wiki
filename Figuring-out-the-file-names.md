@@ -173,3 +173,15 @@ Then two hex values
 |-|-|-|-|-|-|-|-|-|-|-|
 | C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E |
 
+## Version
+
+There are different possible versions.
+```
+   if (gSfm_storage_task == 1) 
+     Use CSfmMp4RecFile::m_latest_version_hb  = 2
+   else 
+     Use  CSfmMp4RecFile::m_latest_version = 8
+```
+Plus of course if the file attributes specify a version directly (?).
+
+      
