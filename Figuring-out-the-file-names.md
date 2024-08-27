@@ -170,5 +170,6 @@ What follows is the resolution W and H.
 Then two hex values
 
 | stream type | len_index | version | date | start time | end time | record type | width | height | hex1 | hex 2 |
-|-|-|-|-|-|-|-|-|
-| C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E|
+|-|-|-|-|-|-|-|-|-|-|
+| C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E |
+
