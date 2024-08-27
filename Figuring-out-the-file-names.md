@@ -164,3 +164,11 @@ RecS02_DST20240623_163915_163924_0_380_200_033C800000_7EB2A.mp4
 ```
 
 Let's look at libStorageFileManager.so from the home hub firmware
+There is a new unknown flag in the attributes: 0x1000000 which decides if the next character is a 0 or a type of record (schedule record, motion record, rf record, ai other).
+
+What follows is the resolution W and H.
+Then two hex values
+
+| stream type | len_index | version | date | start time | end time | record type | width | height | hex1 | hex 2 |
+|-|-|-|-|-|-|-|-|
+| C | 0| 2 | DST20240812 | 183729 | 183802 | 0 | 380 | 200 | 033C800000 | 8655E|
