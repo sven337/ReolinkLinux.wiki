@@ -145,10 +145,10 @@ Thankfully they left some symbols in. `CSfmMp4RecFile::Build_file_name`, `CSfmMp
 # Filename structure for Reolink Home Hub
 
 ```
-`"/mnt/sda/<UID>-<NAME>/Mp4Record/2024-08-27/RecM02_DST20240827_090302_090334_0_800_800_033C820000_61B6F0.mp4"`
+"/mnt/sda/<UID>-<NAME>/Mp4Record/2024-08-27/RecM02_DST20240827_090302_090334_0_800_800_033C820000_61B6F0.mp4"
 
 First I thought the last 6 chars would be the tags so I made a list of those tags for diffrent events:
-```
+
 21DCCD - 001000011101110011001101 - pet + person
 182721 - 000110000010011100100001 - person
 18DF13 - 000110001101111100010011 - motion + person
